@@ -1,0 +1,42 @@
+# 操作系统文件
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+
+# 日志文件
+*.log
+nohup.out
+
+# 数据文件
+*.csv
+*.xlsx
+*.xls
+
+# 备份文件
+*_backup/
+backup_*/
+*副本*.db
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+.claude/
+*.zip
